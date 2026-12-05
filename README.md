@@ -36,10 +36,6 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Richard233n&theme=nord&locale=zh" alt="GitHub Streak" />
 
-### 📦 精选仓库
-
-[![GitHub Repo Card](https://githubcard.com/Richard233n/NodeChat.svg)](https://githubcard.com/Richard233n/NodeChat/card?utm_source=github&utm_medium=readme)
-
 ### 👤 综合概览
 
 ![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Richard233n&theme=nord_dark)
