@@ -29,15 +29,23 @@
 
 ### 📊 数据统计与常用语言
 
-<img height="170" src="https://github-readme-stats.zu1k.com/api?username=Richard233n&locale=cn&line_height=33&show_icons=true&theme=nord&rank_icon=default" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.zu1k.com/api/top-langs/?username=Richard233n&locale=cn&layout=compact&theme=nord" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.zu1k.com/api?username=Richard233r&locale=cn&line_height=33&show_icons=true&theme=nord&rank_icon=default" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.zu1k.com/api/top-langs/?username=Richard233r&locale=cn&layout=compact&theme=nord" alt="Top Languages" />
 
 ### 🔥 连续提交
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Richard233n&theme=nord&locale=zh" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Richard233r&theme=nord&locale=zh" alt="GitHub Streak" />
 
 ### 👤 综合概览
 
-![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Richard233n&theme=nord_dark)
+![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Richard233r&theme=nord_dark)
+
+### 🐍 贡献轨迹
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Richard233r/Richard233r/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Richard233r/Richard233r/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Richard233r/Richard233r/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
